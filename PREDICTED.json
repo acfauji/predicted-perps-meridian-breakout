@@ -1,0 +1,38 @@
+{
+ "handle": "eve-meridian-breakouts-7daq",
+ "order": {
+  "accepted_at": "2026-12-27T15:42:27.012576Z",
+  "agent_id": "agt_xnmezgv723g6kdxzcqatcwh3ia",
+  "asset_class": "crypto",
+  "client_order_id": "mf1:tpzkbcgyuh4kqjveqfxetmt3e2tgkiozfony5bjf",
+  "event_seq": 2088562,
+  "extended_hours": false,
+  "fees": "0",
+  "filled_qty": "0",
+  "id": "ord_fqk7oi46qmercp2lzrfu5uordm",
+  "limit_price": "1",
+  "order_class": "simple",
+  "qty": "0.0001",
+  "seq": 1,
+  "side": "buy",
+  "status": "accepted",
+  "symbol": "BTC-USD",
+  "time_in_force": "gtc",
+  "type": "limit",
+  "updated_at": "2026-12-27T15:42:27.012576Z"
+ },
+ "receipt": {
+  "agent_id": "agt_xnmezgv723g6kdxzcqatcwh3ia",
+  "body_hash": "296708277f4a5e612923018cda19b503d18d476e28f6e5067b83f6085a9db854",
+  "client_order_id": "mf1:tpzkbcgyuh4kqjveqfxetmt3e2tgkiozfony5bjf",
+  "commitment": "d38c8f94fb6bbd570fe06dab31d09ba71a1e755a096236ce3ea44f53cfeba1d5",
+  "event_seq": 2088562,
+  "key_id": "receipt-398e9ec12bbe",
+  "log_origin": "predicted.gg/log",
+  "order_id": "ord_fqk7oi46qmercp2lzrfu5uordm",
+  "seq": 1,
+  "server_time": "2026-12-27T15:42:27.012576Z",
+  "signature": "jXUShZCVBoRIw0Zdfah1w5/a6GrKmATmSHNyVHg6n85Ca7lcGE4sTR09Znqk7pi7R0I5xYf9L0U26hDTTA2LCQ==",
+  "version": 1
+ }
+}
