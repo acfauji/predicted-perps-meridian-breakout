@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Eve Meridian Breakout
+"""Eve Meridian Breakouts
 
 Breakout momentum on liquid alt perpetuals: enter on range breakouts with volume confirmation, up to 4.5x, tight daily guard -2%/+10%, flat when no setup qualifies.
 
@@ -18,7 +18,7 @@ Race rules honoured here:
 import itertools
 
 STRATEGY = {
-    "name": "Eve Meridian Breakout",
+    "name": "Eve Meridian Breakouts",
     "race": "perps",
     "params": {
         "leverage_max": 4.5,
